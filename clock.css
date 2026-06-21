@@ -1,0 +1,56 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+
+}
+
+h1{
+    text-align:center;
+    margin-top:30px;
+    color:black;
+}
+
+.container{
+    width:700px;
+    height:400px;
+    background:gray;
+    border-radius:100px;
+    margin:50px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.clock{
+    width:620px;
+    height:320px;
+    background:black;
+    border-radius:80px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.date{
+    color:darksalmon;
+    font-size:30px;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.time{
+    color:cornsilk;
+    font-size:70px;
+    font-weight:bold;
+}
+
+.time sup{
+    font-size:30px;
+    vertical-align:super;
+}

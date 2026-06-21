@@ -1,0 +1,29 @@
+.FOOTER {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 500px;
+}
+
+.FOOTER-LOGO h2 {
+    margin-bottom: 10px;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.menu p {
+    cursor: pointer;
+}
+
+.menu p:hover {
+    color: #f39c12;
+}
+
+.copyright{
+    font-size: 14px;
+}
